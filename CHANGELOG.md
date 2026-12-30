@@ -1,5 +1,13 @@
 # @stainless-code/persist
 
+## 0.8.1
+
+### Patch Changes
+
+- [#135](https://github.com/stainless-code/persist/pull/135) [`653b616`](https://github.com/stainless-code/persist/commit/653b616043d239310e145539dbaac6a22b37fff0) Thanks [@SutuSebastian](https://github.com/SutuSebastian)! - The skill for a store of your own tells its listeners about each change, so that changes are saved and your UI hears of the load. The skill for Secure Store saves `{ token }` instead of the bare text, which came back as single letters.
+
+- [#115](https://github.com/stainless-code/persist/pull/115) [`9b7a369`](https://github.com/stainless-code/persist/commit/9b7a3690af92a07005de92624dfe5e84ff1a5f4c) Thanks [@SutuSebastian](https://github.com/SutuSebastian)! - The description of `throttleMs` says what happens with `crossTab`: a change that waits is lost when another tab saves. [The guide](https://stainless-code.com/persist/guides/several-tabs#with-throttlems) shows three ways around it.
+
 ## 0.8.0
 
 ### Minor Changes
